@@ -14,7 +14,7 @@ So an `Order` consists of the following types:
 - `Item`: a `Component` can contain 1 to `i` `Items`. An `Item` can have 1 to many `UnitGroup` variations.
 - Each `Orderable`, `Component` and `Item` can have one or more `Dose`. The number of `Doses` depends on the `a` `Adust` of the `Order`
 
-This means that you can express a `Dose` for example both per kg bodyweight and per BSA (body surface area). Each `Item` can be expressed both in for example mass units and molar units. 
+This means that you can express a `Dose` for example both per kg bodyweight and per BSA (body surface area). Each `Item` can be expressed both in, for example, mass units and molar units. 
 
 The following quantities/values can be identified involved in calculation of an `Order`:
 

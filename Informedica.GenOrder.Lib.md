@@ -10,9 +10,9 @@ So an `Order` consists of the following types:
 - `Order`: models a specific order identified by an `Id`.
 - `Prescription: models how an `Order` is prescribed. An `Order` can only be described in a single `Prescription`.
 - `Orderable`: something that can be "ordered". An `Order` can have only one `Orderable`.
-- `Component`: an `Orderable` can consist of 1 to many `Components`. 
-- `Item`: a `Component` can contain 1 to many `Items`. An `Item` can have n `UnitGroup` variations.
-- Each `Orderable`, `Component` and `Item` can have one or more `Dose`. The n `Dose` depends on the n `Adust` of the `Order`
+- `Component`: an `Orderable` can consist of 1 to `c` `Components`. 
+- `Item`: a `Component` can contain 1 to `i` `Items`. An `Item` can have 1 to many `UnitGroup` variations.
+- Each `Orderable`, `Component` and `Item` can have one or more `Dose`. The number of `Doses` depends on the `a` `Adust` of the `Order`
 
 This means that you can express a `Dose` for example both per kg bodyweight and per BSA (body surface area). Each `Item` can be expressed both in for example mass units and molar units. 
 

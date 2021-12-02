@@ -42,3 +42,7 @@ Overall there are 3 remaining issues that have to be resolved.
 2. Available information depends on a nation wide product database. There is already code to extract, transform and load all product data such that it can be used for calculations. For the dosing and preparation rules 
 3. The user needs to interact with the system. A first usability project could be started with calculations limited to the scenarios in which the system is already performant. This is the case for all calculations involving an intermittent dosing regime or standard concentrations. 
 
+## Specific Use Case
+
+A first specific use case could be the creation of an emergency medication list, to be used in acute situations in pediatric medicine. Currently incentive is collected to enable funding of this project.
+
